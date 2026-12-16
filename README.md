@@ -1,5 +1,7 @@
 ## Libreswan
 
+This fork includes the systemd-resolved integration, fixing DNS resolver integration for IPsec connections. The implementation has since been merged into the upstream Libreswan project.
+
 The Libreswan Project: https://libreswan.org/
 
 Libreswan is an Internet Key Exchange (IKE) implementation for Linux,
